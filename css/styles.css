@@ -189,9 +189,17 @@ a, a:link, a:visited, a:hover, a:focus {
 
 /* Footer spacing improvements: prevent cramped copyright/links */
 .site-footer .bottom-footer{
-  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:18px;border-top:1px solid rgba(15,23,42,0.04);margin-top:18px
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  justify-content:center;
+  align-items:center;
+  padding-top:20px;
+  padding-bottom:18px;
+  border-top:1px solid rgba(15,23,42,0.04);
+  margin-top:18px;
 }
-.site-footer .bottom-footer p{margin:0}
+.site-footer .bottom-footer p{margin:0;display:inline-block}
 .site-footer .bottom-footer a{margin-left:8px}
 
 @media (max-width:720px){
